@@ -10,7 +10,7 @@ COPY . .
 RUN dotnet publish src/CampusEvents.Api -c Release -o /app --no-restore
 
 # ---- runtime stage: small Alpine image with only the ASP.NET runtime ----
-FROM mcr.microsoft.com/dotnet/aspnet:8.0-alpine AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0-alpine AS runtime
 ARG APP_VERSION=dev
 ENV APP_VERSION=$APP_VERSION \
     ASPNETCORE_URLS=http://+:8080
