@@ -1,5 +1,5 @@
 # ---- build stage: restore, build and publish with the full SDK ----
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 # Copy project files first so `dotnet restore` is cached until dependencies change.
 COPY CampusEvents.sln ./
