@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{ECCA36BA-51EC-45F8-894D-DD974537B825}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CampusEvents.Api", "src\CampusEvents.Api\CampusEvents.Api.csproj", "{FBE7FABB-DB97-4054-826F-3DEFE07C00B2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7DFEDA68-6350-42FA-973D-4ED7A5CE05C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CampusEvents.Api.Tests", "tests\CampusEvents.Api.Tests\CampusEvents.Api.Tests.csproj", "{A09EADBB-3154-417E-AE61-38D3FF4F0AF5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBE7FABB-DB97-4054-826F-3DEFE07C00B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBE7FABB-DB97-4054-826F-3DEFE07C00B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBE7FABB-DB97-4054-826F-3DEFE07C00B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBE7FABB-DB97-4054-826F-3DEFE07C00B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A09EADBB-3154-417E-AE61-38D3FF4F0AF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A09EADBB-3154-417E-AE61-38D3FF4F0AF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A09EADBB-3154-417E-AE61-38D3FF4F0AF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A09EADBB-3154-417E-AE61-38D3FF4F0AF5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FBE7FABB-DB97-4054-826F-3DEFE07C00B2} = {ECCA36BA-51EC-45F8-894D-DD974537B825}
+		{A09EADBB-3154-417E-AE61-38D3FF4F0AF5} = {7DFEDA68-6350-42FA-973D-4ED7A5CE05C2}
+	EndGlobalSection
+EndGlobal
